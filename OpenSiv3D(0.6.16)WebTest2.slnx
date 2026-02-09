@@ -1,0 +1,6 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Emscripten" />
+  </Configurations>
+  <Project Path="OpenSiv3D(0.6.16)WebTest2/OpenSiv3D(0.6.16)WebTest2.vcxproj" />
+</Solution>
